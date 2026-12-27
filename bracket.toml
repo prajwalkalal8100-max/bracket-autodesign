@@ -1,0 +1,20 @@
+# Units: mm, N, MPa. Mass is reported in grams.
+material = "AL6061-T6"      # see autobracket/config.py for the list
+
+[load]
+force = 2500.0              # N, downwards on the free end of the shelf
+reach = 120.0               # mm, wall plate face to free end
+
+[limits]
+safety_factor = 2.0         # on yield, von Mises
+max_deflection = 0.50       # mm at the free end
+
+[start]                     # first guess, deliberately heavy
+shelf_t = 12.0
+rib_t = 12.0
+rib_h = 30.0
+
+[bounds]                    # search range for each design variable
+shelf_t = [4.0, 14.0]
+rib_t = [4.0, 14.0]
+rib_h = [12.0, 45.0]

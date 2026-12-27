@@ -1,0 +1,8 @@
+name: bracket
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - calculix
+  - pip
+  - pip:
+      - -r requirements.txt
